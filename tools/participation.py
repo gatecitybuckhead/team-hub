@@ -30,9 +30,9 @@ ROSTER = [
     ("Crystal Nicole", "Crystal"),
     ("Angel Colon",    "Angel"),
     ("Karissa",        "Karissa"),
-    ("Gretchen",       "Gretchen"),
-    ("Kennah Jones",   "Kennah"),
 ]
+# Left the team (kept in ALIASES so past responses still normalize):
+# Gretchen (9/1/2026), Kennah Jones (9/30/2026). Removed from ROSTER 11/30.
 
 # Name variants seen in the raw form exports -> canonical roster name.
 # parse_debrief.py normalizes most of these; these are the survivors.
