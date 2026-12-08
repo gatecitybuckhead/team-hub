@@ -1,0 +1,1 @@
+- 2026-12-08: metrics sheet blank at 8am (attendance/giving empty) -> skipped week, second pass fills; meeting_notes.json is behind (Doc Dec 1 block is only the debrief report, no meeting notes) -> skipped.
