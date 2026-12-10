@@ -44,11 +44,9 @@ DST.mkdir(parents=True, exist_ok=True)
 
 # page filename -> (display title, tier). ONLY these are published.
 PAGES = {
-    'debrief.html':    ('Sunday Debrief', 'staff'),
-    'metrics.html':    ('Metrics',        'staff'),
-    'members.html':    ('Members',        'staff'),
-    'serving.html':    ('People & Teams', 'staff'),     # Serving Teams Review (11/17/2026)
-    'finance.html':    ('Finance',        'staff'),
+    # 12/10/2026: the staff-tier pages (debrief, metrics, members, serving,
+    # finance) were RETIRED — docs/staff/<page>.html is a static notice now.
+    # Never add them back here or the hourly publish overwrites the notices.
     'leadership.html': ('Leadership',     'leadership'),
     'budget.html':     ('Budget',         'leadership'),   # Finance Agent budget page (9/28)
     'budget-last.html': ('Budget — last month', 'leadership'),  # prior month, linked from budget.html (10/27)
